@@ -39,7 +39,15 @@
 .lm .row .when{flex:0 0 120px;white-space:nowrap;font-weight:700;color:#56607A}
 .lm .row .what{flex:1 1 300px}
 .lm .stack{display:flex;flex-direction:column;gap:10px}
-.lm .pubs{display:flex;flex-direction:column;gap:22px}
+.lm .pubs{display:flex;flex-direction:column;gap:26px}
+.lm .pub{display:flex;gap:22px;align-items:flex-start}
+.lm .pbody{flex:1 1 auto;min-width:0}
+.lm .thumb{flex:0 0 176px;height:110px;border-radius:8px;border:1px solid #E6EAF2;background:#fff;overflow:hidden;display:flex;align-items:center;justify-content:center}
+.lm .thumb img{width:100%;height:100%;object-fit:contain;display:block}
+.lm .thumb.tile{background:#F3F6FB;flex-direction:column;gap:2px;color:#1F3A68}
+.lm .thumb.tile span:first-child{font-size:22px;line-height:1}
+.lm .thumb .tv{font-family:'Poppins',sans-serif;font-weight:600;font-size:13px;text-align:center;padding:0 8px}
+@media (max-width:600px){.lm .pub{flex-direction:column;gap:10px}.lm .thumb{flex-basis:auto;width:100%;height:170px}.lm .thumb.tile{display:none}}
 .lm .pt{font-weight:700;line-height:1.45}
 .lm .pa{margin-top:2px;font-size:15px;color:#56607A}
 .lm .pv{margin-top:2px;font-size:15px}
@@ -97,13 +105,13 @@
 <section id="pubs" class="wrap">
 <h2 class="h2">Publications</h2>
 <div class="pubs">
-<div><p class="pt">Inkling: Investigating Agentic Influence in Early-Stage Illustration</p><p class="pa"><strong>L. M. DiSalvo</strong>, K. Panchal, A. Zhang, H. Wang, S. Mitra</p><p class="pv"><span class="venue">CHI 2027</span><span class="muted"> · Under submission</span></p></div>
-<div><p class="pt">Keeping Neighborhoods Alive</p><p class="pa"><strong>L. M. DiSalvo</strong>, I. Xu, B. Smith</p><p class="pv"><span class="venue">CSCW 2027</span><span class="muted"> · Under submission</span></p></div>
-<div><p class="pt">SocialCue: Exploring the Design Space of Social Wayfinding Assistants for Blind and Low Vision People</p><p class="pa">V. Bossio Botero, S. Sharma, <strong>L. M. DiSalvo</strong>, R. Sharma, I. Xu, B. Smith</p><p class="pv"><span class="venue">CHI 2026</span></p></div>
-<div><p class="pt">Fabric Sensing of Intrinsic Hand Muscle Activity</p><p class="pa">K. Lee, R. Wang, A. Chen, L. Winterbottom, H. C. Leung, <strong>L. M. DiSalvo</strong>, I. Xu, et al.</p><p class="pv"><span class="venue">arXiv 2024</span><span class="muted"> · </span><a href="https://arxiv.org/abs/2412.14185" target="_blank" rel="noopener">arXiv</a></p></div>
-<div><p class="pt">My Pillow Knows My Sleep: Sleep Monitoring with Computational Fabrics</p><p class="pa">Q. Shao, Q. Zhao, I. Xu, <strong>L. M. DiSalvo</strong>, H. M. C. Leung, X. Zhou</p><p class="pv"><span class="venue">UbiComp 2024 Companion</span></p></div>
-<div><p class="pt">Social Media Safety Practices and Flagging Sensitive Posts</p><p class="pa"><strong>L. M. DiSalvo</strong>, G. V. Saenz, W. E. Wong, D. Li</p><p class="pv"><span class="venue">IEEE QRS-C 2022</span><span class="muted"> · </span><a href="https://doi.org/10.1109/QRS-C57518.2022.00012" target="_blank" rel="noopener">DOI</a></p></div>
-<div><p class="pt">Automatic Classification of Web and IoT Privacy Policies</p><p class="pa">J. Carson, <strong>L. M. DiSalvo</strong>, L. Ray</p><p class="pv"><span class="venue">IEEE MASS 2022</span><span class="muted"> · </span><a href="https://doi.org/10.1109/MASS56207.2022.00114" target="_blank" rel="noopener">DOI</a></p></div>
+<div class="pub"><div class="thumb tile" aria-hidden="true"><span>✿</span><span class="tv">CHI 2027</span></div><div class="pbody"><p class="pt">Inkling: Investigating Agentic Influence in Early-Stage Illustration</p><p class="pa"><strong>L. M. DiSalvo</strong>, K. Panchal, A. Zhang, H. Wang, S. Mitra</p><p class="pv"><span class="venue">CHI 2027</span><span class="muted"> · Under submission</span></p></div></div>
+<div class="pub"><div class="thumb tile" aria-hidden="true"><span>✿</span><span class="tv">CSCW 2027</span></div><div class="pbody"><p class="pt">Keeping Neighborhoods Alive</p><p class="pa"><strong>L. M. DiSalvo</strong>, I. Xu, B. Smith</p><p class="pv"><span class="venue">CSCW 2027</span><span class="muted"> · Under submission</span></p></div></div>
+<div class="pub"><div class="thumb tile" aria-hidden="true"><span>✿</span><span class="tv">CHI 2026 Extended Abstracts</span></div><div class="pbody"><p class="pt">SocialCue: Exploring the Design Space of Social Wayfinding Assistants for Blind and Low Vision People</p><p class="pa">V. Bossio Botero, S. Sharma, R. I. Xu, <strong>L. M. DiSalvo</strong>, R. Sharma, B. A. Smith</p><p class="pv"><span class="venue">CHI 2026 Extended Abstracts</span><span class="muted"> · </span><a href="https://doi.org/10.1145/3772363.3799011" target="_blank" rel="noopener">DOI</a></p></div></div>
+<div class="pub"><div class="thumb tile" aria-hidden="true"><span>✿</span><span class="tv">IMWUT 2025</span></div><div class="pbody"><p class="pt">My Pillow Knows My Sleep: Sleep Monitoring with Computational Fabrics in the Pillowcase</p><p class="pa">Q. Shao, J. Chen, H. M. C. Leung, M. Zhao, R. Xu, J. Liu, <strong>L. M. DiSalvo</strong>, X. Jiang, M.-P. St-Onge, X. Zhou</p><p class="pv"><span class="venue">IMWUT 2025</span><span class="muted"> · </span><a href="https://doi.org/10.1145/3749550" target="_blank" rel="noopener">DOI</a></p></div></div>
+<div class="pub"><div class="thumb"><img src="images/teasers/hand-muscle.webp" alt="Embroidered fabric sleeve with sensing electrodes, shown flat and worn on the hand" loading="lazy"></div><div class="pbody"><p class="pt">Fabric Sensing of Intrinsic Hand Muscle Activity</p><p class="pa">K. Lee, R. Wang, A. Chen, L. Winterbottom, H. C. Leung, <strong>L. M. DiSalvo</strong>, I. Xu, et al.</p><p class="pv"><span class="venue">arXiv 2024</span><span class="muted"> · </span><a href="https://arxiv.org/abs/2412.14185" target="_blank" rel="noopener">arXiv</a></p></div></div>
+<div class="pub"><div class="thumb tile" aria-hidden="true"><span>✿</span><span class="tv">IEEE QRS-C 2022</span></div><div class="pbody"><p class="pt">Social Media Safety Practices and Flagging Sensitive Posts</p><p class="pa"><strong>L. M. DiSalvo</strong>, G. V. Saenz, W. E. Wong, D. Li</p><p class="pv"><span class="venue">IEEE QRS-C 2022</span><span class="muted"> · </span><a href="https://doi.org/10.1109/QRS-C57518.2022.00012" target="_blank" rel="noopener">DOI</a></p></div></div>
+<div class="pub"><div class="thumb tile" aria-hidden="true"><span>✿</span><span class="tv">IEEE MASS 2022</span></div><div class="pbody"><p class="pt">Automatic Classification of Web and IoT Privacy Policies</p><p class="pa">J. Carson, <strong>L. M. DiSalvo</strong>, L. Ray</p><p class="pv"><span class="venue">IEEE MASS 2022</span><span class="muted"> · </span><a href="https://doi.org/10.1109/MASS56207.2022.00114" target="_blank" rel="noopener">DOI</a></p></div></div>
 </div>
 <p style="margin-top:22px;font-size:15px"><a href="https://scholar.google.com/citations?user=aYVi-woAAAAJ&amp;hl=en" target="_blank" rel="noopener">Full list on Google Scholar →</a></p>
 </section>
